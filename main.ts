@@ -5,7 +5,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const entry =
-  "The deploy passed CI, so I let the 2 a.m. cron restart the database on a stale DNS record. The cluster went down, but the outage was technically peer-reviewed.";
+  "The deploy passed CI, so I let the 2 a.m. cron restart the database — it followed a stale DNS record and took the whole cluster down. The outage was, technically, peer-reviewed.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", entry, "utf8");
